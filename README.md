@@ -1,5 +1,6 @@
 # weather-etl-pipeline
 # Behind the Pipeline: What Six Cities Taught Me About Building Data Infrastructure
+![Weather ETL Pipeline Overview](weather_analysis.png)
 
 A few days ago, I sat down with a single question. If I wanted to know what was happening with the weather across six cities on three different continents, right now, and again tomorrow, and again next week, how would I actually build something that could answer that reliably, not just once, but every time I asked it.
 
